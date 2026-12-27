@@ -3,6 +3,7 @@ CC = gcc
 CFLAGS = -I../../include \
     -I../../lib/libttak/include \
     -Wall -Wextra -O2 \
+    -std=c2x \
     -D_XOPEN_SOURCE_EXTENDED \
     -D_GNU_SOURCE
 
